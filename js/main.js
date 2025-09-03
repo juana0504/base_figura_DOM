@@ -71,6 +71,17 @@ function Nparrafo(){
     }
 }
 
+function eliminarP(){
+    const Nuevo=document.getElementById('extraParagraphs');
+
+    if (Nuevo.lastChild) {
+        Nuevo.removeChild(Nuevo.lastChild);
+    }
+    else{
+        alert("No Hay Parrafos Para Eliminar");
+    }
+}
+
 
 document.addEventListener('DOMContentLoaded', function() { 
     //Estilos//
@@ -87,6 +98,7 @@ document.addEventListener('DOMContentLoaded', function() {
     document.getElementById('btnChangeTitle').addEventListener('click',changeTitle);
     document.getElementById('btnChangeParagraph').addEventListener('click',parrafo);
     document.getElementById('btnAddParagraph').addEventListener('click',Nparrafo);
+    document.getElementById('btnRemoveParagraph').addEventListener('click',eliminarP);
 
 });
 
