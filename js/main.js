@@ -24,12 +24,17 @@ function moveUp(){
     figura.classList.toggle("topp");
 }
 
+function moveDown(){
+    figura.classList.toggle("botton");
+}
+
 document.addEventListener('DOMContentLoaded', function() { 
     document.getElementById('btnCircle').addEventListener('click', circulo);
     document.getElementById('btnStar').addEventListener('click',estrella);
     document.getElementById('btnGif').addEventListener('click',gif);
     document.getElementById('btnAnim').addEventListener('click',animacion);
     document.getElementById('btnMoveUp').addEventListener('click',moveUp);
+    document.getElementById('btnMoveDown').addEventListener('click',moveDown);
 });
 
 
