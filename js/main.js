@@ -1,5 +1,5 @@
 const figura=document.getElementById("figure");
-const texto=document.getElementById("texts");
+
 
 //Estilos
 function circulo(){
@@ -64,7 +64,7 @@ function parrafo(){
 
 function Nparrafo(){
     const Nparrafo=document.getElementById('extraParagraphs');
-    const nParrafo=prompt("Escribe El Parrafo Nuevo");
+    const nParrafo=prompt("Escribe el Parrafo Nuevo");
 
     if (nParrafo) {
         Nparrafo.textContent=nParrafo;
@@ -82,6 +82,21 @@ function eliminarP(){
     }
 }
 
+//Atributos
+function solicitar(){
+    const Figura=document.getElementById('figure');
+    const color=prompt("Escribe el Color a Cambiar");
+
+    if (color) {
+        Figura.textContent=color;
+        Figura.style.backgroundColor=color;
+        Figura.style.color="#ffff";
+        Figura.style.justifyContent="center";
+        figura.style.textAlign="center";
+        Figura.style.alignItems="center";
+        Figura.style.display="flex"
+    }
+}
 
 document.addEventListener('DOMContentLoaded', function() { 
     //Estilos//
@@ -99,6 +114,9 @@ document.addEventListener('DOMContentLoaded', function() {
     document.getElementById('btnChangeParagraph').addEventListener('click',parrafo);
     document.getElementById('btnAddParagraph').addEventListener('click',Nparrafo);
     document.getElementById('btnRemoveParagraph').addEventListener('click',eliminarP);
+
+    //Atributos//
+    document.getElementById('btnHexColor').addEventListener('click',solicitar);
 
 });
 
