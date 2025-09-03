@@ -10,11 +10,16 @@ function estrella(){
     figura.style.backgroundColor="yellow";
 }
 
+function gif(){
+    figura.style.backgroundImage="url('img/gif.gif')";
+    figura.style.backgroundPosition="center";
+    figura.style.backgroundSize="cover";
+}
 
 document.addEventListener('DOMContentLoaded', function() { 
-  document.getElementById('btnCircle').addEventListener('click', circulo);
+    document.getElementById('btnCircle').addEventListener('click', circulo);
     document.getElementById('btnStar').addEventListener('click',estrella);
-
+    document.getElementById('btnGif').addEventListener('click',gif);
 });
 
 
