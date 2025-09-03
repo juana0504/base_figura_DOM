@@ -53,6 +53,15 @@ function changeTitle(){
     }
 }
 
+function parrafo(){
+    const parrafo=document.getElementById('mainParagraph');
+    const NuevoParrafo=prompt("Escribe Nuevo Parrafo");
+
+    if (NuevoParrafo) {
+        parrafo.textContent=NuevoParrafo;
+    }
+}
+
 document.addEventListener('DOMContentLoaded', function() { 
     //Estilos//
     document.getElementById('btnCircle').addEventListener('click', circulo);
@@ -66,6 +75,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
     //Contenidos//
     document.getElementById('btnChangeTitle').addEventListener('click',changeTitle);
+    document.getElementById('btnChangeParagraph').addEventListener('click',parrafo);
 
 });
 
