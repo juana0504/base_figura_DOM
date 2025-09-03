@@ -18,14 +18,22 @@ function gif(){
 
 function animacion(){
     figura.classList.add("giro");
+    figura.style.backgroundColor="red";
 }
 
 function moveUp(){
     figura.classList.toggle("topp");
+    figura.style.backgroundColor="blue";
 }
 
 function moveDown(){
     figura.classList.toggle("botton");
+    figura.style.backgroundColor="#27F5F2";
+}
+
+function moveLeft(){
+    figura.classList.toggle("left");
+    figura.style.backgroundColor="#9827F5";
 }
 
 document.addEventListener('DOMContentLoaded', function() { 
@@ -35,6 +43,7 @@ document.addEventListener('DOMContentLoaded', function() {
     document.getElementById('btnAnim').addEventListener('click',animacion);
     document.getElementById('btnMoveUp').addEventListener('click',moveUp);
     document.getElementById('btnMoveDown').addEventListener('click',moveDown);
+    document.getElementById('btnMoveLeft').addEventListener('click',moveLeft);
 });
 
 
