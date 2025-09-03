@@ -1,5 +1,7 @@
 const figura=document.getElementById("figure");
+const texto=document.getElementById("texts");
 
+//Estilos
 function circulo(){
     figura.style.borderRadius="50%";
     figura.style.backgroundColor="purple";
@@ -41,7 +43,18 @@ function moveRight(){
     figura.style.backgroundColor="#F5276C";
 }
 
+//Contenidos
+function changeTitle(){
+    const titulo=document.getElementById('mainTitle');
+    const nuevoTexto=prompt("Escribe Nuevo Titulo");
+
+    if (nuevoTexto) {
+        titulo.textContent=nuevoTexto;
+    }
+}
+
 document.addEventListener('DOMContentLoaded', function() { 
+    //Estilos//
     document.getElementById('btnCircle').addEventListener('click', circulo);
     document.getElementById('btnStar').addEventListener('click',estrella);
     document.getElementById('btnGif').addEventListener('click',gif);
@@ -50,6 +63,10 @@ document.addEventListener('DOMContentLoaded', function() {
     document.getElementById('btnMoveDown').addEventListener('click',moveDown);
     document.getElementById('btnMoveLeft').addEventListener('click',moveLeft);
     document.getElementById('btnMoveRight').addEventListener('click',moveRight);
+
+    //Contenidos//
+    document.getElementById('btnChangeTitle').addEventListener('click',changeTitle);
+
 });
 
 
