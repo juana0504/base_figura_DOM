@@ -36,6 +36,11 @@ function moveLeft(){
     figura.style.backgroundColor="#9827F5";
 }
 
+function moveRight(){
+    figura.classList.toggle("right");
+    figura.style.backgroundColor="#F5276C";
+}
+
 document.addEventListener('DOMContentLoaded', function() { 
     document.getElementById('btnCircle').addEventListener('click', circulo);
     document.getElementById('btnStar').addEventListener('click',estrella);
@@ -44,6 +49,7 @@ document.addEventListener('DOMContentLoaded', function() {
     document.getElementById('btnMoveUp').addEventListener('click',moveUp);
     document.getElementById('btnMoveDown').addEventListener('click',moveDown);
     document.getElementById('btnMoveLeft').addEventListener('click',moveLeft);
+    document.getElementById('btnMoveRight').addEventListener('click',moveRight);
 });
 
 

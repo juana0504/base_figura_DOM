@@ -121,3 +121,7 @@ img{
 .left{
   transform: translateX(-45px);
 }
+
+.right{
+  transform: translateX(45px);
+}
