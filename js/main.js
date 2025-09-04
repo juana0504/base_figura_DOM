@@ -132,6 +132,15 @@ function siguiente(){
     mainImage.src = imagenes[imagenS];
 }
 
+function atras(){
+    imagenS--;
+
+    if (imagenS < 0) {
+        imagenS = imagenes.length -1;
+    }
+    mainImage.src=imagenes[imagenS];
+}
+
 function mostrar(){
     const mostrar=document.getElementById("mainImage");
 
@@ -175,6 +184,7 @@ document.addEventListener('DOMContentLoaded', function() {
     document.getElementById('btnHexColor').addEventListener('click',solicitar);
     document.getElementById('btnChooseFigure').addEventListener('click',Ofigura);
     document.getElementById('btnChangeImageNext').addEventListener('click',siguiente);
+    document.getElementById('btnChangeImagePrev').addEventListener('click',atras);
     document.getElementById('btnToggleImage').addEventListener('click',mostrar);
     document.getElementById('btnChangeAlt').addEventListener('click',alt);
 
