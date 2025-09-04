@@ -113,6 +113,17 @@ function Ofigura(){
     }
 }
 
+function mostrar(){
+    const mostrar=document.getElementById("mainImage");
+
+    if (mostrar.style.display==="none") {
+        mostrar.style.display="block";
+    }
+    else{
+        mostrar.style.display="none";    
+    }
+}
+
 document.addEventListener('DOMContentLoaded', function() { 
     //Estilos//
     document.getElementById('btnCircle').addEventListener('click', circulo);
@@ -133,6 +144,7 @@ document.addEventListener('DOMContentLoaded', function() {
     //Atributos//
     document.getElementById('btnHexColor').addEventListener('click',solicitar);
     document.getElementById('btnChooseFigure').addEventListener('click',Ofigura);
+    document.getElementById('btnToggleImage').addEventListener('click',mostrar);
 
 });
 
