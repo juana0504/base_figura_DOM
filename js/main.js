@@ -175,6 +175,10 @@ function openlink(){
     link.setAttribute("target","_blank");
 }
 
+function elimina(){
+    document.getElementById("mainLink").removeAttribute("href");
+}
+
 document.addEventListener('DOMContentLoaded', function() { 
     //Estilos//
     document.getElementById('btnCircle').addEventListener('click', circulo);
@@ -201,6 +205,7 @@ document.addEventListener('DOMContentLoaded', function() {
     document.getElementById('btnChangeAlt').addEventListener('click',alt);
     document.getElementById('btnChangeLink').addEventListener('click',link);
     document.getElementById('btnOpenLink').addEventListener('click',openlink);
+    document.getElementById('btnDisableLink').addEventListener('click',elimina);
 
 });
 
