@@ -126,9 +126,10 @@ function mostrar(){
 
 function alt(){
     const Ntext=prompt("Escribe el nuevo texto para el atributo ALT");
-    const text=document.querySelector('#mainImage');
-
-    text.setAttribute("alt" + Ntext);
+   
+    if (Ntext) {
+        document.getElementById('mainImage').setAttribute("alt", Ntext);
+    }
 
 }
 
