@@ -84,17 +84,32 @@ function eliminarP(){
 
 //Atributos
 function solicitar(){
-    const Figura=document.getElementById('figure');
+    const Cfigura=document.getElementById('figure');
     const color=prompt("Escribe el Color a Cambiar");
 
     if (color) {
-        Figura.textContent=color;
-        Figura.style.backgroundColor=color;
-        Figura.style.color="#ffff";
-        Figura.style.justifyContent="center";
-        figura.style.textAlign="center";
-        Figura.style.alignItems="center";
-        Figura.style.display="flex"
+        Cfigura.textContent=color;
+        Cfigura.style.backgroundColor=color;
+        Cfigura.style.color="#ffff";
+        Cfigura.style.justifyContent="center";
+        Cfigura.style.textAlign="center";
+        Cfigura.style.alignItems="center";
+        Cfigura.style.display="flex"
+    }
+}
+
+function Ofigura(){
+    const opcion=prompt("Escribe una opcion de figura:circulo o Estrella");
+    
+    switch (opcion) {
+        case "circulo":
+            figura.style.borderRadius="50%";
+            figura.style.backgroundColor="purple";
+        break;
+        case "estrella":
+            figura.style.clipPath="polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%,50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%)";
+            figura.style.backgroundColor="yellow";
+        break;
     }
 }
 
@@ -117,6 +132,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
     //Atributos//
     document.getElementById('btnHexColor').addEventListener('click',solicitar);
+    document.getElementById('btnChooseFigure').addEventListener('click',Ofigura);
 
 });
 
