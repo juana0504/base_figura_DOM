@@ -113,6 +113,25 @@ function Ofigura(){
     }
 }
 
+//Lista de Imagenes 
+let imagenes=[
+    "img/imagen.jpg",
+    "img/imagen2.jpg",
+    "img/imagen3.jpg"
+]
+
+let imagenS = 0;
+
+const mainImage=document.getElementById('mainImage');
+
+function siguiente(){
+    imagenS++;
+    if (imagenS >= imagenes.length) {
+        imagenS = 0;
+    }
+    mainImage.src = imagenes[imagenS];
+}
+
 function mostrar(){
     const mostrar=document.getElementById("mainImage");
 
@@ -132,6 +151,8 @@ function alt(){
     }
 
 }
+
+
 
 document.addEventListener('DOMContentLoaded', function() { 
     //Estilos//
@@ -153,6 +174,7 @@ document.addEventListener('DOMContentLoaded', function() {
     //Atributos//
     document.getElementById('btnHexColor').addEventListener('click',solicitar);
     document.getElementById('btnChooseFigure').addEventListener('click',Ofigura);
+    document.getElementById('btnChangeImageNext').addEventListener('click',siguiente);
     document.getElementById('btnToggleImage').addEventListener('click',mostrar);
     document.getElementById('btnChangeAlt').addEventListener('click',alt);
 
