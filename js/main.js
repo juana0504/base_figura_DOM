@@ -124,6 +124,14 @@ function mostrar(){
     }
 }
 
+function alt(){
+    const Ntext=prompt("Escribe el nuevo texto para el atributo ALT");
+    const text=document.querySelector('#mainImage');
+
+    text.setAttribute("alt" + Ntext);
+
+}
+
 document.addEventListener('DOMContentLoaded', function() { 
     //Estilos//
     document.getElementById('btnCircle').addEventListener('click', circulo);
@@ -145,6 +153,7 @@ document.addEventListener('DOMContentLoaded', function() {
     document.getElementById('btnHexColor').addEventListener('click',solicitar);
     document.getElementById('btnChooseFigure').addEventListener('click',Ofigura);
     document.getElementById('btnToggleImage').addEventListener('click',mostrar);
+    document.getElementById('btnChangeAlt').addEventListener('click',alt);
 
 });
 
