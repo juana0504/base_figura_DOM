@@ -169,6 +169,12 @@ function link(){
     }
 }
 
+function openlink(){
+    const link=document.getElementById("mainLink");
+    link.setAttribute("href","https://github.com/juana0504");
+    link.setAttribute("target","_blank");
+}
+
 document.addEventListener('DOMContentLoaded', function() { 
     //Estilos//
     document.getElementById('btnCircle').addEventListener('click', circulo);
@@ -194,6 +200,7 @@ document.addEventListener('DOMContentLoaded', function() {
     document.getElementById('btnToggleImage').addEventListener('click',mostrar);
     document.getElementById('btnChangeAlt').addEventListener('click',alt);
     document.getElementById('btnChangeLink').addEventListener('click',link);
+    document.getElementById('btnOpenLink').addEventListener('click',openlink);
 
 });
 
