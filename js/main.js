@@ -99,12 +99,13 @@ function solicitar(){
 }
 
 function Ofigura(){
-    const opcion=prompt("Escribe una opcion de figura:circulo, estrella o cuadrado");
+    const opcion=prompt("Escribe una opcion de figura: circulo, estrella o cuadrado");
     
     switch (opcion) {
         case "circulo":
             figura.style.borderRadius="50%";
             figura.style.backgroundColor="purple";
+            figura.style.clipPath="none";
         break;
         case "estrella":
             figura.style.clipPath="polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%,50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%)";
@@ -112,6 +113,7 @@ function Ofigura(){
         break;
         case "cuadrado":
             figura.style.borderRadius="0%";
+            figura.style.clipPath="none";
         break;
     }
 }
