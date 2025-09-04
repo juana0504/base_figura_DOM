@@ -161,7 +161,13 @@ function alt(){
 
 }
 
+function link(){
+    const enlace=prompt("Escribe el nuevo enlace para el atributo HREF");
 
+    if (enlace) {
+        document.getElementById('mainLink').setAttribute("href",enlace)
+    }
+}
 
 document.addEventListener('DOMContentLoaded', function() { 
     //Estilos//
@@ -187,6 +193,7 @@ document.addEventListener('DOMContentLoaded', function() {
     document.getElementById('btnChangeImagePrev').addEventListener('click',atras);
     document.getElementById('btnToggleImage').addEventListener('click',mostrar);
     document.getElementById('btnChangeAlt').addEventListener('click',alt);
+    document.getElementById('btnChangeLink').addEventListener('click',link);
 
 });
 
